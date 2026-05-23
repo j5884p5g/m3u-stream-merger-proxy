@@ -1,4 +1,5 @@
 # Start from the official Golang image
+# Triggering build
 FROM docker.io/library/golang:alpine AS build
 
 # Set the Current Working Directory inside the container
